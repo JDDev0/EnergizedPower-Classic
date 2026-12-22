@@ -4,7 +4,7 @@
     "down": "energizedpower:block/plant_growth_chamber_top",
     "east": "energizedpower:block/plant_growth_chamber_side",
     "north": "energizedpower:block/plant_growth_chamber_front",
-    "particle": "energizedpower:block/plant_growth_chamber_top",
+    "particle": "#up",
     "south": "energizedpower:block/plant_growth_chamber_back",
     "up": "energizedpower:block/plant_growth_chamber_top",
     "west": "energizedpower:block/plant_growth_chamber_side"

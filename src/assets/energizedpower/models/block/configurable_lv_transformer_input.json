@@ -1,7 +1,7 @@
 {
   "parent": "energizedpower:block/single_side",
   "textures": {
-    "particle": "energizedpower:block/lv_transformer_input",
+    "particle": "#side",
     "side": "energizedpower:block/lv_transformer_input"
   }
 }

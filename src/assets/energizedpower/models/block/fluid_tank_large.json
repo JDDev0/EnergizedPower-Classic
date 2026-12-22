@@ -3,9 +3,9 @@
   "textures": {
     "front": "energizedpower:block/fluid_tank_large_front",
     "interior": "energizedpower:block/fluid_tank_large_interior",
-    "particle": "energizedpower:block/fluid_tank_large_top",
+    "particle": "#up",
     "side": "energizedpower:block/fluid_tank_large_side",
-    "top": "energizedpower:block/fluid_tank_large_top",
+    "top": "#up",
     "up": "energizedpower:block/fluid_tank_large_top"
   }
 }

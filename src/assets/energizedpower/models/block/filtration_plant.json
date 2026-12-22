@@ -4,7 +4,7 @@
     "down": "energizedpower:block/filtration_plant_top",
     "east": "energizedpower:block/filtration_plant_side",
     "north": "energizedpower:block/filtration_plant_front",
-    "particle": "energizedpower:block/filtration_plant_top",
+    "particle": "#up",
     "south": "energizedpower:block/filtration_plant_back",
     "up": "energizedpower:block/filtration_plant_top",
     "west": "energizedpower:block/filtration_plant_side"

@@ -1,8 +1,9 @@
 {
-  "parent": "minecraft:block/orientable_with_bottom",
+  "parent": "minecraft:block/orientable",
   "textures": {
     "bottom": "energizedpower:block/sawmill_bottom",
     "front": "energizedpower:block/sawmill_front",
+    "particle": "#top",
     "side": "energizedpower:block/sawmill_side",
     "top": "energizedpower:block/sawmill_top"
   }

@@ -1,8 +1,9 @@
 {
-  "parent": "minecraft:block/orientable_with_bottom",
+  "parent": "minecraft:block/orientable",
   "textures": {
     "bottom": "energizedpower:block/uncharger_bottom",
     "front": "energizedpower:block/uncharger_front",
+    "particle": "#top",
     "side": "energizedpower:block/uncharger_side",
     "top": "energizedpower:block/uncharger_top"
   }

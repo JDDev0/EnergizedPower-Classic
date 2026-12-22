@@ -4,7 +4,7 @@
     "down": "energizedpower:block/hv_transformer_not_connected",
     "east": "energizedpower:block/hv_transformer_input",
     "north": "energizedpower:block/hv_transformer_output",
-    "particle": "energizedpower:block/hv_transformer_not_connected",
+    "particle": "#up",
     "south": "energizedpower:block/hv_transformer_not_connected",
     "up": "energizedpower:block/hv_transformer_not_connected",
     "west": "energizedpower:block/hv_transformer_not_connected"

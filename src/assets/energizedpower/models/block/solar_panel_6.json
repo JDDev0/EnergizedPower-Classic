@@ -1,7 +1,7 @@
 {
   "parent": "energizedpower:block/solar_panel_template",
   "textures": {
-    "particle": "energizedpower:block/solar_panel_6_top",
+    "particle": "#top",
     "side": "energizedpower:block/solar_panel_6_side",
     "top": "energizedpower:block/solar_panel_6_top"
   }

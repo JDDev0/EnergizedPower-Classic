@@ -1,8 +1,9 @@
 {
-  "parent": "minecraft:block/orientable_with_bottom",
+  "parent": "minecraft:block/orientable",
   "textures": {
     "bottom": "energizedpower:block/uhv_transformer_input",
     "front": "energizedpower:block/uhv_transformer_output",
+    "particle": "#top",
     "side": "energizedpower:block/uhv_transformer_input",
     "top": "energizedpower:block/uhv_transformer_input"
   }

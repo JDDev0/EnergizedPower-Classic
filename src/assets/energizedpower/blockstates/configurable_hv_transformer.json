@@ -81,7 +81,7 @@
     {
       "apply": {
         "model": "energizedpower:block/configurable_hv_transformer_not_connected",
-        "y": 180
+        "x": 180
       },
       "when": {
         "south": "not_connected"
@@ -90,7 +90,7 @@
     {
       "apply": {
         "model": "energizedpower:block/configurable_hv_transformer_input",
-        "y": 180
+        "x": 180
       },
       "when": {
         "south": "receive"
@@ -99,7 +99,7 @@
     {
       "apply": {
         "model": "energizedpower:block/configurable_hv_transformer_output",
-        "y": 180
+        "x": 180
       },
       "when": {
         "south": "extract"

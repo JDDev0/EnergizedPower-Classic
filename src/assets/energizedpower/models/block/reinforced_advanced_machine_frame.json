@@ -4,7 +4,7 @@
     "down": "energizedpower:block/reinforced_advanced_machine_frame_top",
     "east": "energizedpower:block/reinforced_advanced_machine_frame_side",
     "north": "energizedpower:block/reinforced_advanced_machine_frame_side",
-    "particle": "energizedpower:block/reinforced_advanced_machine_frame_top",
+    "particle": "#up",
     "south": "energizedpower:block/reinforced_advanced_machine_frame_side",
     "up": "energizedpower:block/reinforced_advanced_machine_frame_top",
     "west": "energizedpower:block/reinforced_advanced_machine_frame_side"
