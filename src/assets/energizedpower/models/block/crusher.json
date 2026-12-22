@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "energizedpower:block/crusher_bottom",
+    "front": "energizedpower:block/crusher_front",
+    "side": "energizedpower:block/crusher_side",
+    "top": "energizedpower:block/crusher_top"
+  }
+}

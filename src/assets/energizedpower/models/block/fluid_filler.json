@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "energizedpower:block/fluid_filler_bottom",
+    "front": "energizedpower:block/fluid_filler_front",
+    "side": "energizedpower:block/fluid_filler_side",
+    "top": "energizedpower:block/fluid_filler_top"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "energizedpower:block/metal_press_top",
+    "front": "energizedpower:block/metal_press_front",
+    "side": "energizedpower:block/metal_press_side",
+    "top": "energizedpower:block/metal_press_top"
+  }
+}

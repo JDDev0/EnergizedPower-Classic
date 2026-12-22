@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "energizedpower:block/charger_bottom",
+    "front": "energizedpower:block/charger_front",
+    "side": "energizedpower:block/charger_side",
+    "top": "energizedpower:block/charger_top"
+  }
+}

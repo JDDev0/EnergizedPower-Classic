@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "working=false": {
+      "model": "energizedpower:block/charging_station"
+    },
+    "working=true": {
+      "model": "energizedpower:block/charging_station_on"
+    }
+  }
+}
