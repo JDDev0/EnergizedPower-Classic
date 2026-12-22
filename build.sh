@@ -1,6 +1,6 @@
 #!/bin/bash
 
-PACK_VERSION="3.0.0-26.4.x"
+PACK_VERSION="3.0.0-26.3.x"
 
 cd src || exit
 mkdir -pv "../build"
